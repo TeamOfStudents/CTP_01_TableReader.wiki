@@ -3,11 +3,11 @@
 ## Übersicht
 Zur Koordination der Arbeit an diesem gemeinsamen Projekt wird die Arbeit in viele kleine Arbeitspakete aufgeteilt. Die Arbeitspakete sind zu Übungszwecken erheblich kleiner als bei realen Softwareprojekten zu erwarten wäre, da die Teamarbeit der Hauptzweck des Projektes ist und nicht die schnellstmögliche oder effiziente Umsetzung des Projekts.
 
-### issues
+### Issues
 
 Die einzelnen Arbeitspakete werden in der Planungsphase mit Hilfe von GitHub:issues organisiert. Bei der Abarbeitung eines Arbeitspakets sollte darauf geachtet werden, dass die gegebene Aufgabe so präzise wie möglich umgesetzt wird und der gestellte Aufgabenrahmen nicht überschritten wird, um nicht Aufgaben eines anderen Arbeitspakets gleich mit zu erledigen.
 
-### pull requests
+### Pull Requests
 Im Normalfall hat niemand direkte Schreibberechtigung auf dem Main Branch, es muss zwingend ein pull request erstellt werden, dieser muss von 2 Personen reviewed werden (Die Anzahl von 2 Personen ist dabei erstmal willkürlich gewählt und hängt von der Anzahl der Personen ab die sich aktiv am Projekt beteiligen).
 
 ## Detaillierte Vorgehensweise
@@ -18,11 +18,18 @@ Eine Auflistung der zur Bearbeitung zur Verfügung stehenden Arbeitspakete / Iss
 oder<br> in einer [gefilterten Issue Liste](https://github.com/ComcaveTeamwork/CTP_01_TableReader/issues?q=is%3Aissue+is%3Aopen+-label%3A%22--+in+Bearbeitung%22%2C%2B%2Bdependent%2B%2B)
 </details>
 
-- Dem Issue das Label "In Bearbeitung" hinzufügen [GitHub Hilfe zu Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#applying-a-label)
+- Dem Issue das Label "In Bearbeitung" hinzufügen, siehe auch [GitHub Hilfe zu Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#applying-a-label)
 - Einen neuen Branch erstellen <details><summary>`klicken für mehr Infos:`</summary>
-Alle Arbeiten am Code geschehen zunächst auf diesem neuen "Feature" Branch ("feature" weil hier neue Features entwickelt werden). Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Der Name des Branches sollte sich an folgendem Schema orientieren:<br> _Benutzername_-issue-_issueNumber_-_Stichwort_, also z.B. <br> `HolgerSin-issue-11-button_einfuegen`. Hierbei sollte "Stichwort" ein kurzer und prägnanter Begriff sein, kein langer Text.
+Alle Arbeiten am Code geschehen zunächst auf diesem neuen `Feature` Branch ("feature" weil hier neue Features entwickelt werden). Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Der Name des Branches sollte sich an folgendem Schema orientieren:<br> _Benutzername_-issue-_issueNumber_-_Stichwort_, also z.B. <br> `HolgerSin-issue-11-button_einfuegen`. Hierbei sollte "Stichwort" ein kurzer und prägnanter Begriff sein, kein langer Text.
 </details>
 
-- Einen [**Draft** Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen <details><summary>`klicken für mehr Infos:`</summary> 
-Der Pull Request dient dazu, den neu geschaffene (Feature) Branch später auf den `main` Branch zu mergen. Die Bezeichnung **Draft** bedeutet, dass der Pull Request und die Arbeiten am Code noch im Anfangsstadium und nicht "ready for review" sind. Der Draft Pull Request sollte bitte so früh wie möglich gestellt werden. Dadurch wird für jedermann in der Projektübersicht deutlich, dass die Arbeit tatsächlich begonnen hat.
+- Einen [**Draft** Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen, dabei den bearbeiteten [Issue verlinken](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) <details><summary>`klicken für mehr Infos:`</summary> 
+Der Pull Request dient dazu, den neu geschaffene (`Feature`) Branch später auf den `main` Branch zu mergen. Die Bezeichnung **Draft** bedeutet, dass der Pull Request und die Arbeiten am Code noch im Anfangsstadium und nicht "ready for review" sind. Der Draft Pull Request sollte bitte so früh wie möglich gestellt werden. Dadurch wird für jedermann in der Projektübersicht deutlich, dass die Arbeit tatsächlich begonnen hat.
+Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull Request erhält ein Label "++Draft PR++" und er wird zum Project Board hinzugefügt (ggf. auch zu mehreren)
 </details>
+
+- Wenn der bearbeitete Branch bereit zum Review ist, [den Pull Request als "ready for review" markieren](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review)
+
+- Ggf. andere Teammitglieder zum Review markieren (Verfahren WIP)
+
+
