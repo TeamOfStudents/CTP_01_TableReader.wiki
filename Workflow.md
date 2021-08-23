@@ -9,3 +9,12 @@ Die einzelnen Arbeitspakete werden in der Planungsphase mit Hilfe von GitHub:iss
 
 ### pull requests
 Im Normalfall hat niemand direkte Schreibberechtigung auf dem Main Branch, es muss zwingend ein pull request erstellt werden, dieser muss von 2 Personen reviewed werden (Die Anzahl von 2 Personen ist dabei erstmal willkürlich gewählt und hängt von der Anzahl der Personen ab die sich aktiv am Projekt beteiligen).
+
+## Detaillierte Vorgehensweise
+Diese Vorgehensweise ist eine Empfehlung und "Work in Progress"
+
+- Auswahl des Arbeitspakets
+- Dem Issue das Label "In Bearbeitung" hinzufügen
+- Einen neuen Branch erstellen (vorzugsweise innerhalb des Repositories, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Name des Branches: ...
+
+
