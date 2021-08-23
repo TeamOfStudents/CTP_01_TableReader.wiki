@@ -20,6 +20,9 @@ oder<br> in einer [gefilterten Issue Liste](https://github.com/ComcaveTeamwork/C
 
 - Dem Issue das Label "In Bearbeitung" hinzufügen [GitHub Hilfe zu Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#applying-a-label)
 - Einen neuen Branch erstellen <details><summary>`klicken für mehr Infos:`</summary>
-Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Name des Branches sollte sich an folgendem Schema orientieren:<br> _Benutzername_-issue-_issueNumber_-_Stichwort_, also z.B. `HolgerSin-issue-11-button_einfuegen`. Hierbei sollte "Stichwort" ein kurzer und prägnanter Begriff sein, kein langer Text.
+Alle Arbeiten am Code geschehen zunächst auf diesem neuen "Feature" Branch ("feature" weil hier neue Features entwickelt werden). Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Der Name des Branches sollte sich an folgendem Schema orientieren:<br> _Benutzername_-issue-_issueNumber_-_Stichwort_, also z.B. <br> `HolgerSin-issue-11-button_einfuegen`. Hierbei sollte "Stichwort" ein kurzer und prägnanter Begriff sein, kein langer Text.
 </details>
-- Einen [Pull Request **Draft**](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen, mit dem der neu geschaffene Branch auf den `main` Branch gemergt wird. Dieser Draft Pull Request sollte bitte so früh wie möglich gestellt werden
+
+- Einen [**Draft** Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen <details><summary>`klicken für mehr Infos:`</summary> 
+Der Pull Request dient dazu, den neu geschaffene (Feature) Branch später auf den `main` Branch zu mergen. Die Bezeichnung **Draft** bedeutet, dass der Pull Request und die Arbeiten am Code noch im Anfangsstadium und nicht "ready for review" sind. Der Draft Pull Request sollte bitte so früh wie möglich gestellt werden. Dadurch wird für jedermann in der Projektübersicht deutlich, dass die Arbeit tatsächlich begonnen hat.
+</details>
