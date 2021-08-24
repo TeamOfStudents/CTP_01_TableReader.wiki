@@ -3,15 +3,23 @@
 ## Übersicht
 Zur Koordination der Arbeit an diesem gemeinsamen Projekt wird die Arbeit in viele kleine Arbeitspakete aufgeteilt. Die Arbeitspakete sind zu Übungszwecken erheblich kleiner als bei realen Softwareprojekten zu erwarten wäre, da die Teamarbeit der Hauptzweck des Projektes ist und nicht die schnellstmögliche oder effiziente Umsetzung des Projekts.
 
+
 ### Issues
 
 Die einzelnen Arbeitspakete werden in der Planungsphase mit Hilfe von GitHub:issues organisiert. Bei der Abarbeitung eines Arbeitspakets sollte darauf geachtet werden, dass die gegebene Aufgabe so präzise wie möglich umgesetzt wird und der gestellte Aufgabenrahmen nicht überschritten wird, um nicht Aufgaben eines anderen Arbeitspakets gleich mit zu erledigen.
 
+### GitHub Flow
+
+Der [GitHub Flow](https://guides.github.com/introduction/flow/) beschreibt den Grundgedanken von Gut/GitHub, dass Arbeiten und Änderungen nie direkt auf dem `main` Branch erfolgen sollten. Diesem Grundgedanken möchte ich hier folgen, die genauen Arbeitsschritte sind unter "detaillierte Vorgehensweise" beschrieben.
+
 ### Pull Requests
-Im Normalfall hat niemand direkte Schreibberechtigung auf dem Main Branch, es muss zwingend ein pull request erstellt werden, dieser muss von 2 Personen reviewed werden (Die Anzahl von 2 Personen ist dabei erstmal willkürlich gewählt und hängt von der Anzahl der Personen ab die sich aktiv am Projekt beteiligen).
+Im Normalfall hat niemand direkte Schreibberechtigung auf dem `main` Branch, es muss zwingend ein pull request erstellt werden, dieser muss von 2 Personen reviewed werden (Die Anzahl von 2 Personen ist dabei erstmal willkürlich gewählt und hängt von der Anzahl der Personen ab die sich aktiv am Projekt beteiligen).
+
 
 ## Detaillierte Vorgehensweise
 Diese Vorgehensweise ist eine Empfehlung und "Work in Progress", sie kann als Checkliste zum abarbeiten von Issues / Arbeitsaufträgen genutzt werden.
+
+### Abarbeiten von Arbeitspaketen
 
 - Auswahl des Arbeitspakets  <details><summary>`klicken für mehr Infos:`</summary>
 Eine Auflistung der zur Bearbeitung zur Verfügung stehenden Arbeitspakete / Issues findet sich z.B.<br> im [Project Board "Planung" unter ToDo](https://github.com/ComcaveTeamwork/CTP_01_TableReader/projects/2#column-15641992) 
@@ -32,4 +40,11 @@ Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull
 
 - Ggf. andere Teammitglieder zum Review markieren (Verfahren WIP)
 
+### Teilnahme am Review process
 
+Damit der Gesamtprozess funktioniert, ist es nötig sich auch am Reviewprozess zu beteiligen. Der Reviewprozess dient im produktiven Einsatz insbesondere der Sicherstellung der Qualität des Codes, in unserem Repository wäre es auch eine gute Möglichkeit, die Grundkenntnisse in Javascript zu festigen indem man die Pull Requests der Kollegen reviewt.
+Wenn Ihr zum Review eingeladen wurdet, wäre es Begrüßenswert wenn Ihr nach Ansicht der im Code vorgenommenen Änderungen einen Review zu hinterlassen. Ein Review kann 3 Zustände haben:
+- Approving
+- Comment only
+- Changes requested
+[Weitere Details bei GitHub](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews)
