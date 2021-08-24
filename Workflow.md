@@ -48,4 +48,4 @@ Wenn Ihr zum Review eingeladen wurdet, wäre es Begrüßenswert wenn Ihr nach An
 - Comment only
 - Changes requested
 
-[Weitere Details bei GitHub](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews)
+[Weitere Infos zum Reviewprozess bei GitHub](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews)
