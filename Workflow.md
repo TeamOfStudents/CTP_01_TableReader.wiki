@@ -34,7 +34,7 @@ Bezüglich der Zuweisung von issues und pull requests wartet bitte bis Euch issu
 - Dem Issue das Label "In Bearbeitung" hinzufügen, siehe auch [GitHub Hilfe zu Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#applying-a-label)
 
 - Einen neuen Branch erstellen <details><summary>`klicken für mehr Infos:`</summary>
-Alle Arbeiten am Code geschehen zunächst auf diesem neuen `Feature` Branch ("feature" weil hier neue Features entwickelt werden). Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Der Name des Branches sollte sich an folgendem Schema orientieren:<br> _Benutzername_-issue-_issueNumber_-_Stichwort_, also z.B. <br> `HolgerSin-issue-11-button_einfuegen`. Hierbei sollte "Stichwort" ein kurzer und prägnanter Begriff sein, kein langer Text.
+Alle Arbeiten am Code geschehen zunächst auf diesem neuen `Feature` Branch ("feature" weil hier neue Features entwickelt werden). Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Der Name des Branches sollte sich an folgendem Schema orientieren:<br> _Benutzername_-feature-_issueNumber_-_Stichwort_, also z.B. <br> `HolgerSin-feature-11-button_einfuegen`. Hierbei sollte "Stichwort" ein kurzer und prägnanter Begriff sein, kein langer Text.
 </details>
 
 - Einen [**Draft** Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen, dabei den bearbeiteten [Issue verlinken](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) <details><summary>`klicken für mehr Infos:`</summary> 
@@ -49,7 +49,7 @@ Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull
 ### Teilnahme am Review process
 
 Damit der Gesamtprozess funktioniert, ist es nötig sich auch am Reviewprozess zu beteiligen. Der Reviewprozess dient im produktiven Einsatz insbesondere der Sicherstellung der Qualität des Codes, in unserem Repository wäre es auch eine gute Möglichkeit, die Grundkenntnisse in Javascript zu festigen indem man die Pull Requests der Kollegen reviewt.
-Wenn Ihr zum Review eingeladen wurdet, wäre es Begrüßenswert wenn Ihr nach Ansicht der im Code vorgenommenen Änderungen einen Review zu hinterlassen. Ein Review kann 3 Zustände haben:
+Wenn Ihr zum Review eingeladen wurdet, wäre es Begrüßenswert wenn Ihr nach Ansicht der im Code vorgenommenen Änderungen einen Review hinterlasst. Ein Review kann 3 Zustände haben:
 - Approving
 - Comment only
 - Changes requested
