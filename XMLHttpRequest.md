@@ -31,3 +31,5 @@ Lasst uns zunächst einen Blick auf die Parameter werfen, die die Funktion von u
 
 Für genauere Informationen empfehle ich folgende Quelle: https://www.tecchannel.de/a/hypertext-transfer-protocol,401210,6 <br/>
 In unserem Beispiel werden wir uns jedoch hauptsächlich auf die GET-Methode beziehen, welche dafür verantwortlich ist, Dokumente und Daten aus anderen Quellen anzufordern.
+
+// WIRD KOMPLETTIERT.
