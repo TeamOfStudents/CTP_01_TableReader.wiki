@@ -10,8 +10,8 @@ In diesem Beispiel wird ein neues Objekt vom Typen "XMLHttpRequest" instanziiert
 
 Es gibt genau 5 Eigenschaften, die es zu verstehen gilt, wenn man mit dem Objekt arbeiten möchte. Um das Wiki einzuweihen, werde ich einfach mal versuchen, das Objekt näher zu beschreiben und Leuten die es als Nachschlagewerk nutzen möchten, gegebenenfalls eine kleine Einführung zu liefern indem ich die wichtigsten Eigenschaften hier auflisten werde.
 
-Anmerkung: Ich werde mich in diesem Beispiel permanent auf die Referenzvariable "request" beziehen.
+Anmerkung: Ich werde mich in diesem Beispiel permanent auf die Referenzvariable "request" beziehen, die ja wie bereits erwähnt eine Instanz des Objektes "XMLHttpRequest" ist.
 <br/>
 
 ## Die Open-Methode
-Syntax: ``
+Syntax: `request.open(string methode, string url)`
