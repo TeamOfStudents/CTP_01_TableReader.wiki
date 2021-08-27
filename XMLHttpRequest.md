@@ -27,4 +27,6 @@ Lasst uns zunächst einen Blick auf die Parameter werfen, die die Funktion von u
 - PUT
 - DELETE
 - TRACE
-- CONNECT
+- CONNECT <br/>
+
+Für genauere Informationen empfehle ich dringlichst diese Quelle: https://www.tecchannel.de/a/hypertext-transfer-protocol,401210,6
