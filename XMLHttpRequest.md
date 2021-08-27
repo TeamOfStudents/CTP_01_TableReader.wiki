@@ -18,4 +18,13 @@ Syntax: <br/>
 `request.open(string methode, string url)`
 <br/>
 
-Lasst uns zunächst einen Blick auf die Parameter werfen, die die Funktion von uns verlangt. Der erste Parameter ist vom Typen "string" und erwartet somit eine Zeichenkette. Warum heißt der Parameter jetzt "methode"? Ganz einfach - weil es notwendig ist konkret auszudrücken, mit welcher HTTP-Methodik wir diesen Request (diese Anfrage) stellen möchten. 
+Lasst uns zunächst einen Blick auf die Parameter werfen, die die Funktion von uns verlangt. Der erste Parameter ist vom Typen "string" und erwartet somit eine Zeichenkette. Warum heißt der Parameter jetzt "methode"? Ganz einfach - weil es notwendig ist konkret auszudrücken, mit welcher HTTP-Methodik wir diesen Request (diese Anfrage) stellen möchten. Hier ist eine kurze Auflistung von allen HTTP-Methoden, die es gibt: <br/>
+
+- GET
+- POST
+- OPTIONS
+- HEAD
+- PUT
+- DELETE
+- TRACE
+- CONNECT
