@@ -14,4 +14,5 @@ Anmerkung: Ich werde mich in diesem Beispiel permanent auf die Referenzvariable 
 <br/>
 
 ## Die Open-Methode
-Syntax: `request.open(string methode, string url)`
+Syntax: <br/>
+`request.open(string methode, string url)`
