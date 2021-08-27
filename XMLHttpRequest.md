@@ -16,3 +16,6 @@ Anmerkung: Ich werde mich in diesem Beispiel permanent auf die Referenzvariable 
 ## Die Open-Methode
 Syntax: <br/>
 `request.open(string methode, string url)`
+<br/>
+
+Lasst uns zunächst einen Blick auf die Parameter werfen, die die Funktion von uns verlangt. Der erste Parameter ist vom Typen "string" und erwartet somit eine Zeichenkette. Warum heißt der Parameter jetzt "methode"? Ganz einfach - weil es notwendig ist konkret auszudrücken, mit welcher HTTP-Methodik wir diesen Request (diese Anfrage) stellen möchten. 
