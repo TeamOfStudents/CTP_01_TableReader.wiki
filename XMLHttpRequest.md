@@ -5,4 +5,4 @@ Wann immer wir in JavaScript den Begriff "XMLHttpRequest" lesen, können wir fes
 Angenommen wir sehen folgenden Code innerhalb einer Datei:<br/>
 `var request = new XMLHttpRequest();`<br/>
 
-Test
+In diesem Beispiel wird ein neues Objekt vom Typen "XMLHttpRequest" instanziiert und in der Variable "request" hinterlegt. Wann immer wir also mit dem Objekt arbeiten, oder allgemein kommunizieren möchten, verweisen wir auf die Referenzvariable, die in unserem Beispiel den einfachen Namen "request" trägt.
