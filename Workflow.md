@@ -10,7 +10,7 @@ Die einzelnen Arbeitspakete werden in der Planungsphase mit Hilfe von GitHub:iss
 
 ### GitHub Flow
 
-Der [GitHub Flow](https://guides.github.com/introduction/flow/) beschreibt den Grundgedanken von Gut/GitHub, dass Arbeiten und Änderungen nie direkt auf dem `main` Branch erfolgen sollten. Diesem Grundgedanken möchte ich hier folgen, die genauen Arbeitsschritte sind unter "detaillierte Vorgehensweise" beschrieben.
+Der [GitHub Flow](https://guides.github.com/introduction/flow/) beschreibt den Grundgedanken von Git/GitHub, dass Arbeiten und Änderungen nie direkt auf dem `main` Branch erfolgen sollten. Diesem Grundgedanken möchte ich hier folgen, die genauen Arbeitsschritte sind unter "detaillierte Vorgehensweise" beschrieben.
 
 ### Pull Requests
 Im Normalfall hat niemand direkte Schreibberechtigung auf dem `main` Branch, es muss zwingend ein pull request erstellt werden, dieser muss von 2 Personen reviewed werden (Die Anzahl von 2 Personen ist dabei erstmal willkürlich gewählt und hängt von der Anzahl der Personen ab die sich aktiv am Projekt beteiligen).
@@ -41,6 +41,8 @@ Alle Arbeiten am Code geschehen zunächst auf diesem neuen `Feature` Branch ("fe
 Der Pull Request dient dazu, den neu geschaffene (`Feature`) Branch später auf den `main` Branch zu mergen. Die Bezeichnung **Draft** bedeutet, dass der Pull Request und die Arbeiten am Code noch im Anfangsstadium und nicht "ready for review" sind. Der Draft Pull Request sollte bitte so früh wie möglich gestellt werden. Dadurch wird für jedermann in der Projektübersicht deutlich, dass die Arbeit tatsächlich begonnen hat.
 Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull Request erhält ein Label "++Draft PR++" und er wird zum Project Board hinzugefügt (ggf. auch zu mehreren)
 </details>
+
+- Code bearbeiten und auf den `feature` Branch comitten. Dabei die gegebene Aufgabe so präzise wie möglich umsetzen und den gestellten Aufgabenrahmen nicht überschreiten.
 
 - Wenn der bearbeitete Branch bereit zum Review ist, [den Pull Request als "ready for review" markieren](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review)
 
