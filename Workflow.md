@@ -46,7 +46,7 @@ Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull
 
 - Wenn der bearbeitete Branch bereit zum Review ist, [den Pull Request als "ready for review" markieren](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review)
 
-- Ggf. andere Teammitglieder zum Review markieren (Verfahren WIP)
+- Andere Teammitglieder zum Review markieren - Stand 29.08.21: 6 Reviewer required, am besten alle (aktiven) Teammitglieder zum Review markieren
 
 ### Teilnahme am Review process
 
