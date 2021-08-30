@@ -39,6 +39,7 @@ Alle Arbeiten am Code geschehen zunächst auf diesem neuen `Feature` Branch ("fe
 
 - Einen [**Draft** Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen, dabei den bearbeiteten [Issue verlinken](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) <details><summary>`klicken für mehr Infos:`</summary> 
 Der Pull Request dient dazu, den neu geschaffene (`Feature`) Branch später auf den `main` Branch zu mergen. Die Bezeichnung **Draft** bedeutet, dass der Pull Request und die Arbeiten am Code noch im Anfangsstadium und nicht "ready for review" sind. Der Draft Pull Request sollte bitte so früh wie möglich gestellt werden. Dadurch wird für jedermann in der Projektübersicht deutlich, dass die Arbeit tatsächlich begonnen hat.
+Tragt Euch selbst dann am besten auch als Assignee ein.
 Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull Request erhält ein Label "++Draft PR++" und er wird zum Project Board hinzugefügt (ggf. auch zu mehreren)
 </details>
 
