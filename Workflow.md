@@ -33,13 +33,14 @@ Bezüglich der Zuweisung von issues und pull requests wartet bitte bis Euch issu
 
 - Dem Issue das Label "In Bearbeitung" hinzufügen, siehe auch [GitHub Hilfe zu Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#applying-a-label)
 
-- Einen neuen Branch erstellen, Namenskonvention: _Benutzername_-feature-_issueNumber_-_Stichwort_ <details><summary>`klicken für mehr Infos:`</summary>
-Alle Arbeiten am Code geschehen zunächst auf diesem neuen `Feature` Branch ("feature" weil hier neue Features entwickelt werden). Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Der Name des Branches sollte sich an folgendem Schema orientieren:<br> _Benutzername_-feature-_issueNumber_-_Stichwort_, also z.B. <br> `HolgerSin-feature-11-button_einfuegen`. Hierbei sollte "Stichwort" ein kurzer und prägnanter Begriff sein, kein langer Text.
+- Einen neuen Branch erstellen, Namenskonvention: `<author>-<branch-type>-<issue#>-<summary>` <details><summary>`klicken für mehr Infos:`</summary>
+_branch-type_ ist hier im Normalfall (für die Abarbeitung von Arbeitspaketen) "**feature**", weitere Möglichkeiten wären z.B. "**bug**" oder "**testing**" <br>
+Alle Arbeiten am Code geschehen zunächst auf diesem neuen `feature` Branch ("feature" weil hier neue Features entwickelt werden). Der Branch sollte vorzugsweise innerhalb dieses Repositories erstellt werden, nicht in einem Fork - zwecks Übersichtlichkeit und Automatisierung). Der Name des Branches sollte sich an folgendem Schema orientieren:<br> `<author>-<branch-type>-<issue#>-<summary>`, also z.B. <br> `HolgerSin-feature-11-button_einfuegen`. <br> Hierbei sollte _summary_ ein kurzes und prägnantes Stichwort sein, kein langer Text.
 </details>
 
-- Einen [**Draft** Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen, dabei den bearbeiteten [Issue verlinken](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) <details><summary>`klicken für mehr Infos:`</summary> 
-Der Pull Request dient dazu, den neu geschaffene (`Feature`) Branch später auf den `main` Branch zu mergen. Die Bezeichnung **Draft** bedeutet, dass der Pull Request und die Arbeiten am Code noch im Anfangsstadium und nicht "ready for review" sind. Der Draft Pull Request sollte bitte so früh wie möglich gestellt werden. Dadurch wird für jedermann in der Projektübersicht deutlich, dass die Arbeit tatsächlich begonnen hat.
-Tragt Euch selbst dann am besten auch als Assignee ein.
+- Einen [**Draft** Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) stellen, dabei den bearbeiteten [Issue verlinken](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue), Namenskonvention `"PR for issue #"-<issue#>-<summary>` <details><summary>`klicken für mehr Infos:`</summary> 
+Der Pull Request dient dazu, den neu geschaffene (`feature`) Branch später auf den `main` Branch zu mergen. Die Bezeichnung **Draft** bedeutet, dass der Pull Request und die Arbeiten am Code noch im Anfangsstadium und nicht "ready for review" sind. Der Draft Pull Request sollte bitte so früh wie möglich gestellt werden. Dadurch wird für jedermann in der Projektübersicht deutlich, dass die Arbeit tatsächlich begonnen hat. <br>
+Tragt Euch selbst dann am besten auch als Assignee ein. <br>
 Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull Request erhält ein Label "++Draft PR++" und er wird zum Project Board hinzugefügt (ggf. auch zu mehreren)
 </details>
 
@@ -47,7 +48,7 @@ Folgendes geschieht bei der Erstellung eines Pull Requests automatisch: Der Pull
 
 - Wenn der bearbeitete Branch bereit zum Review ist, [den Pull Request als "ready for review" markieren](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review)
 
-- Andere Teammitglieder zum Review markieren - Stand 29.08.21: 6 Reviewer required, am besten alle (aktiven) Teammitglieder zum Review markieren
+- Andere Teammitglieder zum Review markieren - Stand 03.09.21: 4 Reviewer required, am besten alle (aktiven) Teammitglieder zum Review markieren
 
 ### Teilnahme am Review process
 
